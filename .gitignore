@@ -1,0 +1,14 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Personal puzzle inputs
+/inputs/
+**/input.txt
+**/input.personal.txt
+
+# Build artifacts
+/bin/
+*.exe
+*.test
