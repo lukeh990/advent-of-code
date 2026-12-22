@@ -2,8 +2,10 @@ package main
 
 import (
 	"errors"
+	"fmt"
 
 	d2601 "github.com/lukeh990/advent-of-code/solutions/2026/day01"
+	d2603 "github.com/lukeh990/advent-of-code/solutions/2026/day03"
 )
 
 type Solver func(string) (string, error)
@@ -16,6 +18,7 @@ type Solution struct {
 var solutions = map[string]map[int]Solution{
 	"2026": {
 		1: {d2601.Part1, d2601.Part2},
+		3: {d2603.Part1, d2603.Part2},
 	},
 }
 
@@ -35,7 +38,7 @@ func runPart(input, year string, day, part int) error {
 	}
 
 	if err != nil {
-		return err
+		fmt.Println("Error: ", err)
 	}
 
 	println(out)
