@@ -5,6 +5,7 @@ import (
 	"fmt"
 
 	d2601 "github.com/lukeh990/advent-of-code/solutions/2026/day01"
+	d2602 "github.com/lukeh990/advent-of-code/solutions/2026/day02"
 	d2603 "github.com/lukeh990/advent-of-code/solutions/2026/day03"
 )
 
@@ -18,6 +19,7 @@ type Solution struct {
 var solutions = map[string]map[int]Solution{
 	"2026": {
 		1: {d2601.Part1, d2601.Part2},
+		2: {d2602.Part1, d2602.Part2},
 		3: {d2603.Part1, d2603.Part2},
 	},
 }
